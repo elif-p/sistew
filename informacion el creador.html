@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Información del Creador - Conectividad Avanzada</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #000000, #1a0000, #4d0000);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Encabezado */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  padding: 1rem 2rem;
+  background-color: rgba(0, 0, 0, 0.6);
+  border-bottom: 2px solid red;
+}
+
+.btn-principal {
+  padding: 0.6rem 1.2rem;
+  background-color: red;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-right: 1rem;
+  border: 2px solid #ff4444;
+  transition: 0.3s;
+}
+
+.btn-principal:hover {
+  background-color: #ff4444;
+  border-color: red;
+  transform: scale(1.05);
+}
+
+header h1 {
+  flex-grow: 1;
+  text-align: center;
+  font-size: 2rem;
+  margin: 0.5rem 0;
+  color: red;
+  text-shadow: 0 0 10px red;
+}
+
+/* Caja de información */
+.creator-box {
+  background-color: rgba(10, 0, 0, 0.7);
+  margin: 2rem auto;
+  width: 90%;
+  max-width: 550px;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 0 20px red;
+  text-align: center;
+  border: 2px solid red;
+}
+
+.creator-box h2 {
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+  color: red;
+  text-shadow: 0 0 10px red;
+}
+
+.creator-box p {
+  margin: 0.6rem 0;
+  font-size: 1.1rem;
+}
+
+/* Navegación inferior */
+.navigation-buttons {
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+  flex-wrap: wrap;
+}
+
+.navigation-buttons a {
+  text-decoration: none;
+  padding: 0.8rem 1.5rem;
+  background-color: red;
+  color: black;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+  width: 120px;
+  text-align: center;
+  border: 2px solid #ff4444;
+  box-shadow: 0 0 12px red;
+}
+
+.navigation-buttons a:hover {
+  background-color: #ff4444;
+  transform: scale(1.05);
+}
+
+/* Pie de página */
+footer {
+  background-color: rgba(0, 0, 0, 0.5);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: auto;
+  border-top: 2px solid red;
+  color: red;
+  text-shadow: 0 0 8px red;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+  }
+  .btn-principal {
+    margin-bottom: 10px;
+  }
+  .navigation-buttons {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+  }
+  .navigation-buttons a {
+    width: 100%;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="btn-principal">Inicio</a>
+  <h1>Información del Creador</h1>
+</header>
+
+<div class="creator-box">
+  <h2>Sobre el Proyecto</h2>
+  <p><strong>Nombre:</strong> Jefferson Alexander Soriano Garcia</p>
+  <p><strong>Rol:</strong>  estudiante</p>
+  <p><strong>Proyecto:</strong> Sitio web educativo sobre <b>sistemas operativos inteligentes</b>.</p>
+  <p><strong>Correo:</strong> JEFfSORIANO@gmail.com</p>
+  <p><strong>Teléfono:</strong> 3457-1045</p>
+</div>
+
+<div class="navigation-buttons">
+  <a href="formulario.html">Atrás</a>
+  <a href="index.html">Siguiente</a>
+</div>
+
+<footer>
+  <p>© 2025 | Diseñado por Jefferson Alexander Soriano Garcia | sección 2-1</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Información General - Sistemas Operativos Inteligentes</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, black, #550000, #aa0000);
+      color: #f0f0f0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      border: 8px solid red; /* margen rojo */
+    }
+
+    header {
+      position: relative;
+      text-align: center;
+      padding: 2rem 1rem;
+      background-color: rgba(0, 0, 0, 0.8);
+      box-shadow: 0 0 20px red;
+    }
+
+    header h1 {
+      color: red;
+      text-shadow: 0 0 12px black;
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.1rem;
+      color: #ffcccc;
+    }
+
+    .btn-principal {
+      position: absolute;
+      left: 1rem;
+      top: 1.5rem;
+      background-color: red;
+      color: white;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 0 10px black;
+      transition: all 0.3s ease;
+    }
+
+    .btn-principal:hover {
+      background-color: black;
+      color: red;
+      box-shadow: 0 0 15px red;
+    }
+
+    .section {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      gap: 2rem;
+    }
+
+    .section:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+
+    .text {
+      flex: 1 1 300px;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 0 12px red;
+      border: 2px solid red;
+    }
+
+    .text strong {
+      color: red;
+    }
+
+    .imagen-parrafo {
+      flex: 1 1 300px;
+      max-width: 280px;
+      border: 2px solid red;
+      border-radius: 10px;
+      object-fit: cover;
+      box-shadow: 0 0 15px red;
+    }
+
+    .navigation-buttons {
+      display: flex;
+      justify-content: space-between;
+      padding: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .navigation-buttons a {
+      text-decoration: none;
+      padding: 0.8rem 1.5rem;
+      background-color: red;
+      color: white;
+      border-radius: 8px;
+      font-weight: bold;
+      box-shadow: 0 0 10px black;
+      transition: all 0.3s ease;
+      margin: 0.5rem;
+    }
+
+    .navigation-buttons a:hover {
+      background-color: black;
+      color: red;
+      box-shadow: 0 0 20px red;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: rgba(0, 0, 0, 0.7);
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+      margin-top: auto;
+      color: #ffcccc;
+      border-top: 2px solid red;
+    }
+
+    @media (max-width: 768px) {
+      .section {
+        flex-direction: column;
+        padding: 1.5rem;
+      }
+      .imagen-parrafo {
+        max-width: 100%;
+      }
+      header h1 {
+        font-size: 1.6rem;
+      }
+      .btn-principal {
+        position: static;
+        display: inline-block;
+        margin-bottom: 1rem;
+      }
+      .navigation-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <a href="index.html" class="btn-principal">Inicio</a>
+    <h1>Sistemas Operativos Inteligentes</h1>
+    <p>Automatización, análisis en tiempo real y funcionamiento autónomo</p>
+  </header>
+
+  <!-- Información General -->
+  <div class="section">
+    <img src="imagenes/img1.jpg" alt="Sistemas Operativos Inteligentes" class="imagen-parrafo">
+    <div class="text">
+      <strong>¿QUE REPRESENTAN LOS SISTEMAS OPERATIVOS INTELIGENTES?</strong><br><br>
+      Los <strong>Sistemas Operativos Inteligentes</strong> representan una evolución de los sistemas tradicionales,
+      ya que integran <strong>inteligencia artificial</strong>, capacidad de aprendizaje automático y análisis autónomo.
+      Su objetivo es optimizar el rendimiento del hardware, mejorar la seguridad y tomar decisiones sin intervención humana.<br><br>
+      
+      🔍 <strong>¿Qué los hace inteligentes?</strong><br>
+      - Pueden predecir el comportamiento del usuario.<br>
+      - Optimización automática del rendimiento.<br>
+      - Capacidad de autodiagnóstico.<br>
+      - Mejor administración de energía y recursos.<br><br>
+
+      💡 <strong>Aplicaciones actuales:</strong><br>
+      - Asistentes virtuales integrados en el sistema.<br>
+      - Ajustes automáticos según patrones de uso.<br>
+      - Monitoreo de seguridad en tiempo real.<br>
+      - Integración con dispositivos inteligentes del entorno.<br><br>
+
+      Los Sistemas Operativos Inteligentes buscan ofrecer un entorno más seguro, eficiente y adaptable,
+      transformando la manera en que interactuamos con la tecnología.
+    </div>
+  </div>
+
+  <!-- Avances -->
+  <div class="section">
+    <img src="imagenes/img2.jpg" alt="Avances en sistemas inteligentes" class="imagen-parrafo">
+    <div class="text">
+      <strong>¿CUAL ES EL AVANCE EN SISTEMAS OPERATIVOS INTELIGENTES?</strong><br><br>
+      En los últimos años, los sistemas operativos han incorporado módulos avanzados de IA que permiten
+      aprender del usuario y del entorno para mejorar su funcionamiento.<br><br>
+
+      🔥 <strong>Avances recientes:</strong><br>
+      - Seguridad predictiva contra amenazas.<br>
+      - Gestión inteligente de memoria y CPU.<br>
+      - Sistemas autónomos capaces de repararse.<br>
+      - Integración con servicios en la nube para análisis avanzado.<br><br>
+
+      Gracias a estos avances, los sistemas operativos modernos pueden anticipar fallas,
+      ajustar configuraciones y ofrecer una experiencia más fluida y personalizada.
+    </div>
+  </div>
+
+  <!-- Futuro -->
+  <div class="section">
+    <img src="imagenes/img3.jpg" alt="Futuro de los sistemas inteligentes" class="imagen-parrafo">
+    <div class="text">
+      <strong>¿CUAL ES EL FUTURO DE LOS SISTEMAS OPERATIVOS INTELIGENTES?</strong><br><br>
+      El futuro de los sistemas operativos estará marcado por la autonomía total y la integración
+      con dispositivos y redes inteligentes en todo el entorno.<br><br>
+
+      🚀 <strong>Tendencias futuras:</strong><br>
+      - Sistemas completamente autónomos que toman decisiones críticas.<br>
+      - Integración total con IoT y hogares inteligentes.<br>
+      - Comunicación entre dispositivos para compartir recursos.<br>
+      - Mayor uso de sistemas basados en la nube.<br><br>
+
+      Estos avances permitirán sistemas más seguros, rápidos y completamente adaptables, 
+      capaces de aprender por sí mismos y mejorar continuamente su desempeño.
+    </div>
+  </div>
+
+  <!-- Navegación -->
+  <div class="navigation-buttons">
+    <a href="index.html">⬅ Atrás</a>
+    <a href="caracteristicas.html">Siguiente ➡</a>
+  </div>
+
+  <footer>
+    <p>© 2025 | Diseñado por Jefferson Alexander Soriano Garcia | Sección 2-1</p>
+  </footer>
+</body>
+</html>

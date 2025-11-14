@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registros Guardados</title>
+
+  <style>
+    body {
+      background: #000;
+      color: #fff;
+      font-family: "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    h1 {
+      color: red;
+      text-shadow: 0 0 10px red;
+      margin-bottom: 20px;
+      font-size: 2rem;
+      text-align: center;
+    }
+
+    .contenedor {
+      background: rgba(20, 20, 20, 0.9);
+      padding: 20px;
+      border-radius: 12px;
+      width: 90%;
+      max-width: 700px;
+      border: 3px solid red;
+      box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+    }
+
+    .registro {
+      background: #111;
+      padding: 15px;
+      border-left: 4px solid red;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+    }
+
+    .registro b {
+      color: red;
+    }
+
+    .no-datos {
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+      font-size: 1.1rem;
+    }
+
+    .btn-volver, .btn-eliminar {
+      margin-top: 20px;
+      text-decoration: none;
+      background: red;
+      padding: 10px 20px;
+      color: #000;
+      font-weight: bold;
+      border-radius: 6px;
+      box-shadow: 0 0 12px red;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .btn-volver:hover,
+    .btn-eliminar:hover {
+      background: #ff4444;
+      transform: scale(1.05);
+    }
+
+    .btn-eliminar {
+      background: #770000;
+      color: white;
+      margin-left: 10px;
+      border: 2px solid red;
+    }
+
+    .btn-eliminar:hover {
+      background: #aa0000;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Registros del Formulario</h1>
+
+  <div class="contenedor" id="contenedor"></div>
+
+  <div>
+    <a href="formulario.html" class="btn-volver">Volver</a>
+    <button class="btn-eliminar" onclick="eliminarDatos()">Eliminar datos</button>
+  </div>
+ <footer>
+    <p>© 2025 | diseñado por, jefferson Alexander soriano Garcia | sección 2-1</p>
+  </footer>
+  <script>
+    const contenedor = document.getElementById("contenedor");
+    const datos = JSON.parse(localStorage.getItem("formularioDB")) || [];
+
+    function mostrarDatos() {
+      if (datos.length === 0) {
+        contenedor.innerHTML = `<p class="no-datos">No hay registros guardados.</p>`;
+        return;
+      }
+
+      let html = "";
+      datos.forEach(d => {
+        html += `
+          <div class="registro">
+            <p><b>Nombre:</b> ${d.nombre}</p>
+            <p><b>Correo:</b> ${d.correo}</p>
+            <p><b>Opinión:</b> ${d.opinion}</p>
+            <p><b>Fecha:</b> ${d.fecha}</p>
+          </div>
+        `;
+      });
+
+      contenedor.innerHTML = html;
+    }
+
+    // Versión SIN confirm() — elimina directo
+    function eliminarDatos() {
+      localStorage.removeItem("formularioDB");
+      location.reload(); // Recargar de inmediato
+    }
+
+    mostrarDatos();
+  </script>
+
+</body>
+</html>

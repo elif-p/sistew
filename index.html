@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sistemas Operativos Inteligentes — Inicio</title>
+  <style>
+    :root{
+      --bg1: #000;
+      --bg2: #160000;
+      --accent: #ff0000;
+      --accent-dark: #770000;
+      --muted: #ffbebe;
+      --card: #0f0f0f;
+      --glass: rgba(255,0,0,0.06);
+    }
+
+    *{box-sizing:border-box;}
+    html,body{
+      margin:0;
+      padding:0;
+      font-family:"Segoe UI", Arial, sans-serif;
+      background: radial-gradient(ellipse at 10% 10%, #110000 0%, var(--bg2) 25%, var(--bg1) 100%);
+      color:#fff;
+    }
+
+    main{
+      max-width:1100px;
+      margin:2rem auto;
+      padding:0 1rem;
+      display:flex;
+      flex-direction:column;
+      gap:2rem;
+    }
+
+    /* Título central */
+    .title-main{
+      text-align:center;
+      margin-top:1rem;
+    }
+    .title-main h1{
+      font-size:2rem;
+      margin:0;
+      color:var(--accent);
+      text-shadow:0 0 8px #b30000;
+    }
+    .title-main p{
+      margin:8px 0 0;
+      color:#ffdfdf;
+      opacity:0.9;
+    }
+
+    /* Hero */
+    .hero{
+      display:flex;
+      gap:1.6rem;
+      align-items:center;
+      background: linear-gradient(180deg, rgba(255,0,0,0.05), rgba(0,0,0,0.35));
+      border:1px solid rgba(255,0,0,0.12);
+      padding:1.6rem;
+      border-radius:14px;
+      box-shadow:0 12px 40px rgba(0,0,0,0.6);
+    }
+
+    .hero-left{flex:1}
+
+    .eyebrow{
+      color:var(--accent);
+      font-weight:700;
+      font-size:0.85rem;
+      margin-bottom:0.6rem;
+    }
+
+    .lead{
+      font-size:1.5rem;
+      margin:0 0 0.6rem;
+    }
+    .lead small{
+      display:block;
+      font-size:0.9rem;
+      margin-top:0.6rem;
+      color:#ffbebe;
+    }
+
+    /* Grid */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+    }
+
+    .card{
+      background: linear-gradient(180deg, rgba(255,0,0,0.03), rgba(0,0,0,0.35));
+      border:1px solid rgba(255,0,0,0.10);
+      padding:16px;
+      border-radius:12px;
+      min-height:120px;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+      transition:transform .18s ease, box-shadow .18s ease;
+    }
+    .card:hover{
+      transform:translateY(-6px);
+      box-shadow:0 18px 40px rgba(255,0,0,0.1);
+    }
+
+    .title{
+      font-weight:800;
+      color:var(--accent);
+      margin-bottom:6px;
+    }
+
+    .card p{
+      margin:0;
+      color:#ffdede;
+      opacity:0.95;
+    }
+
+    .cta{
+      margin-top:12px;
+      display:flex;
+      justify-content:flex-end;
+    }
+
+    .btn{
+      background:var(--accent);
+      color:black;
+      padding:8px 12px;
+      border-radius:8px;
+      font-weight:800;
+      text-decoration:none;
+      border:2px solid var(--accent-dark);
+      transition:transform .12s ease;
+    }
+    .btn:hover{
+      transform: translateY(-3px);
+      background:#cc0000;
+      color:#fff;
+    }
+
+    footer{
+      margin:2.5rem auto;
+      text-align:center;
+      color:#ffbebe;
+      font-size:0.9rem;
+    }
+
+    /* Responsive */
+    @media(max-width:900px){
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:560px){
+      .grid{grid-template-columns:1fr}
+      .lead{font-size:1.2rem}
+    }
+
+  </style>
+</head>
+<body>
+
+  <main>
+
+    <!-- Título principal SIN barra superior -->
+    <div class="title-main">
+      <h1>Sistemas Operativos Inteligentes</h1>
+      <p>Explora, aprende y navega por todo el proyecto</p>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-left">
+        <div class="eyebrow">Proyecto</div>
+        <h2 class="lead">Toda la información sobre <strong style="color:var(--accent)">Sistemas Operativos Inteligentes</strong></h2>
+        <small>Viaja entre conceptos, características, videos, formularios y registros.</small>
+      </div>
+    </section>
+
+    <!-- TARJETAS -->
+    <section>
+      <div class="grid">
+
+        <article class="card">
+          <div>
+            <div class="title">CONCEPTOS</div>
+            <p>Definiciones esenciales y base del tema.</p>
+          </div>
+          <div class="cta">
+            <a class="btn" href="conceptos.html">Ir →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="title">CARACTERÍSTICAS</div>
+            <p>Lista estructurada de puntos clave.</p>
+          </div>
+          <div class="cta">
+            <a class="btn" href="caracteristicas.html">Ir →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="title">VIDEO & ENLACES</div>
+            <p>Material multimedia y enlaces útiles.</p>
+          </div>
+          <div class="cta">
+            <a class="btn" href="video.html">Ir →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="title">FORMULARIO</div>
+            <p>Envia tu opinión rápidamente.</p>
+          </div>
+          <div class="cta">
+            <a class="btn" href="formulario.html">Ir →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="title">REGISTROS</div>
+            <p>Consulta la información que has guardado.</p>
+          </div>
+          <div class="cta">
+            <a class="btn" href="almacenamiento.html">Ir →</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2025 — Diseñado por Jeffersson Alexander Soriano García
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title> Características</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #000000, #1a0000, #330000);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+
+/* ----- ENCABEZADO ----- */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.btn-principal {
+  padding: 0.6rem 1.2rem;
+  background-color: #ff0000;
+  color: white;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-right: 1rem;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-principal:hover {
+  background-color: #660000;
+  color: #fff;
+}
+
+header h1 {
+  flex-grow: 1;
+  text-align: center;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  margin: 0.5rem 0;
+  color: #ff5555;
+}
+
+header p {
+  width: 100%;
+  text-align: center;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  color: #ff9999;
+  line-height: 1.5;
+  margin-top: 0.5rem;
+}
+
+/* ----- IMAGEN ----- */
+.contenedor-imagen {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.contenedor-imagen img {
+  width: 40%;
+  max-width: 380px;
+  border: 4px solid red;
+  border-radius: 10px;
+}
+
+/* ----- TABLA ----- */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+  backdrop-filter: blur(6px);
+  min-width: 950px;
+}
+
+th, td {
+  padding: 1.2rem;
+  border-bottom: 1px solid rgba(255,0,0,0.3);
+  text-align: left;
+  word-wrap: break-word;
+}
+
+th {
+  background-color: rgba(80, 0, 0, 0.6);
+  font-size: 1.2rem;
+  color: #ff4444;
+}
+
+td {
+  font-size: 1.05rem;
+  color: #ffdddd;
+}
+
+tr:last-child td { border-bottom: none; }
+
+/* ----- BOTONES DE NAVEGACIÓN ----- */
+.navigation-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 2.5rem;
+}
+
+.navigation-buttons a {
+  text-decoration: none;
+  padding: 0.8rem 1.8rem;
+  background-color: #660000;
+  color: white;
+  border-radius: 12px;
+  font-weight: bold;
+  border: 2px solid #ff0000;
+  transition: all 0.3s ease;
+}
+
+.navigation-buttons a:hover {
+  background-color: #ff0000;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* ----- PIE DE PÁGINA ----- */
+footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 1.5rem 1rem 0.8rem;
+  font-size: 0.95rem;
+  color: #ff8888;
+}
+
+/* ----- RESPONSIVE DESIGN ----- */
+@media (max-width: 1024px) {
+  table { min-width: 750px; }
+}
+
+@media (max-width: 768px) {
+  table { min-width: 600px; font-size: 0.95rem; }
+  th, td { padding: 1rem; }
+  .navigation-buttons { flex-direction: column; gap: 1rem; width: 100%; }
+  .navigation-buttons a { width: 100%; text-align: center; }
+}
+
+@media (max-width: 480px) {
+  table { min-width: 100%; font-size: 0.9rem; }
+  header h1 { font-size: 1.6rem; }
+  header p { font-size: 0.9rem; }
+  .contenedor-imagen img { width: 70%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="btn-principal">Inicio</a>
+  <h1> Características</h1>
+  <p>Principales características sobre tecnologías avanzadas y sistemas modernos.</p>
+</header>
+
+<!-- IMAGEN AGREGADA AQUÍ -->
+<div class="contenedor-imagen">
+  <img src="imagenes/img5.jpg" alt="Imagen ">
+</div>
+
+<div class="table-wrapper">
+  <table>
+    <tr>
+      <th>Característica</th>
+      <th>Descripción</th>
+      <th>Ejemplo</th>
+    </tr>
+    <tr>
+      <td>Automatización Inteligente</td>
+      <td>Capacidad de realizar tareas sin intervención humana mediante algoritmos avanzados.</td>
+      <td>Casas inteligentes que ajustan temperatura y luces.</td>
+    </tr>
+    <tr>
+      <td>Interconexión Continua</td>
+      <td>Dispositivos conectados constantemente para compartir información.</td>
+      <td>Relojes inteligentes, sensores y electrodomésticos conectados.</td>
+    </tr>
+    <tr>
+      <td>Aprendizaje del Usuario</td>
+      <td>El sistema adapta su funcionamiento según hábitos y preferencias.</td>
+      <td>Asistentes virtuales que personalizan respuestas.</td>
+    </tr>
+    <tr>
+      <td>Optimización de Recursos</td>
+      <td>Mejor uso de energía, memoria y procesamiento.</td>
+      <td>Gestión eficiente en dispositivos móviles.</td>
+    </tr>
+    <tr>
+      <td>Seguridad Avanzada</td>
+      <td>Detección temprana de amenazas y protección reforzada.</td>
+      <td>Sistemas que bloquean accesos sospechosos automáticamente.</td>
+    </tr>
+    <tr>
+      <td>Interfaz Intuitiva</td>
+      <td>Experiencia más cómoda, natural y accesible para el usuario.</td>
+      <td>Control por voz, gestos o pantallas táctiles.</td>
+    </tr>
+    <tr>
+      <td>Escalabilidad</td>
+      <td>Capacidad de ampliarse y adaptarse a nuevas funciones.</td>
+      <td>Dispositivos compatibles con nuevas actualizaciones.</td>
+    </tr>
+    <tr>
+      <td>Integración con el Entorno</td>
+      <td>Los sistemas interactúan con el ambiente para mejorar el rendimiento.</td>
+      <td>Sensores ambientales que ajustan procesos automáticamente.</td>
+    </tr>
+  </table>
+</div>
+
+<div class="navigation-buttons">
+  <a href="conceptos.html">Atrás</a>
+  <a href="video.html">Siguiente</a>
+</div>
+
+<footer>
+  <p>© 2025 | diseñado por, jefferson Alexander soriano Garcia | sección 2-1</p>
+</footer>
+
+</body>
+</html>
+
